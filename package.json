@@ -1,0 +1,13 @@
+{
+  "name": "mishwar-server",
+  "version": "1.0.0",
+  "description": "Multiplayer Socket.io server for Mishwar",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "socket.io": "^4.8.1"
+  }
+}
